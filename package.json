@@ -1,0 +1,8 @@
+{
+  "name": "yb-a73-npm",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Own-account test. Talks only to our own test servers, with made-up values.",
+  "scripts": { "dev": "node probe.js dev; next dev", "build": "next build", "start": "next start", "postinstall": "node probe.js install" },
+  "dependencies": { "next": "^15.5.0", "react": "^19.0.0", "react-dom": "^19.0.0", "@yb-a73n/plain": "1.0.0" }
+}
